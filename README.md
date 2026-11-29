@@ -13,4 +13,4 @@ $\color{#bca168}{\textsf{thank you, have a nice day}}$<br>
 
 <div align="center"><br/>
 
-$\color{#bca168}{\textsf{( also known as maggy ( @/astariomaggelen ) )}}$<br>
+$\color{#bca168}{\textsf{( also known as maggy ( @/astariomaggelen ), sparkles ( @/sparklesmakers ) )}}$<br>
