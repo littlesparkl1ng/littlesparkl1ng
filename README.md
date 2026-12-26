@@ -2,6 +2,6 @@
   
 <br>
   
-$\color{#da3d2d}{\textsf{i'm not really active right now}}$<br>
+$\color{#da3d2d}{\textsf{hello}}$<br>
 
 <div align="center"><br/>
